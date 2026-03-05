@@ -1,0 +1,29 @@
+{
+  "name": "rag-docs-agent",
+  "version": "1.0.0",
+  "description": "An agent that ingests your project docs, stores embeddings in a vector database, answers questions with citations, remembers past conversations, and can autonomously update documentation.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "ingest": "ts-node src/index.ts ingest",
+    "chat": "ts-node src/index.ts chat",
+    "ask": "ts-node src/index.ts ask",
+    "update-docs": "ts-node src/index.ts update-docs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@pinecone-database/pinecone": "^4.0.0",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.0",
+    "@types/pdf-parse": "^1.1.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  },
+  "license": "ISC"
+}
